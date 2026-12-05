@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>社会人マナー辞典 — 上座・下座シミュレーター＆名刺交換・敬語・ビジネス作法ガイド</title>
+  <meta
+    name="description"
+    content="どちらが上座で下座か（応接室・会議室・和室・エレベーター・タクシー・社用車・新幹線・会食）を図解と練習モードで即確認。名刺の渡し方6ステップ、敬語・NG言い換え検索、メールテンプレート、お辞儀の角度、慶弔マナー、15問実践クイズまで網羅した社会人マナー総合サイト。"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="社会人マナー辞典 — 上座・下座＆名刺交換・敬語・ビジネス作法ガイド" />
+  <meta
+    property="og:description"
+    content="上座・下座の席次シミュレーター、名刺交換ステップ図解、敬語早見表、メールテンプレート、15問の実践検定クイズで社会人の美しい所作を身につけるWeb辞典。"
+  />
+  <meta property="og:url" content="https://pg-darksan.github.io/business-manners/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body id="top">
+  <!-- Skip Link -->
+  <a class="skip-link" href="#main-content">本文へスキップ</a>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="社会人マナー辞典 トップへ">
+        <img class="brand-mark" src="./favicon.svg" width="36" height="36" alt="" />
+        <span class="brand-text">
+          <span class="brand-title">社会人マナー辞典</span>
+          <span class="brand-sub">Business Manners Atlas</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a href="#seating">上座・下座</a>
+        <a href="#meishi">名刺交換</a>
+        <a href="#keigo">敬語・言葉遣い</a>
+        <a href="#communication">メール・電話</a>
+        <a href="#scenes">場面別マナー</a>
+        <a href="#quiz">実践クイズ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-counter" href="#visitor-counter-card" title="来客数カウンター詳細を見る">
+          <span class="vc-dot" id="header-vc-dot" aria-hidden="true"></span>
+          <span class="header-counter-label">来客数</span>
+          <span class="header-counter-num" id="header-visitor-count">---</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-controls="site-nav"
+          aria-expanded="false"
+          aria-label="メニューを開閉"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">JAPANESE BUSINESS ETIQUETTE REFERENCE</p>
+          <h1>迷わない、美しい所作。<br />社会人マナー実践辞典</h1>
+          <p class="hero-lead">
+            「どちらが上座で下座？」「名刺の正しい渡し方と並べ方は？」「この敬語は失礼じゃない？」——
+            商談・移動・来客・メールの現場で今すぐ引ける図解ガイドと、動かして覚える席次シミュレーターを1ページにまとめました。
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" id="hero-btn-seating" href="#seating">上座・下座を図解で確認</a>
+            <a class="btn btn-outline" id="hero-btn-meishi" href="#meishi">名刺交換ステップを見る</a>
+          </div>
+
+          <div class="quick-lookup" aria-label="よく調べられる項目クイックアクセス">
+            <span class="quick-lookup-label">今すぐ早引き：</span>
+            <div class="quick-chips">
+              <button type="button" class="quick-chip" data-quick-action="seating:taxi">タクシーの上座</button>
+              <button type="button" class="quick-chip" data-quick-action="seating:company_car">社用車の逆転ルール</button>
+              <button type="button" class="quick-chip" data-quick-action="seating:elevator">エレベーターの立ち位置</button>
+              <button type="button" class="quick-chip" data-quick-action="meishi:5">複数人の名刺の並べ方</button>
+              <button type="button" class="quick-chip" data-quick-action="keigo:mistake">NG敬語の言い換え</button>
+              <button type="button" class="quick-chip" data-quick-action="scene:bowing">お辞儀の3角度</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual: Golden Principle Summary Card -->
+        <div class="hero-visual" aria-label="上座・下座の基本原則ミニ図解">
+          <div class="hero-card">
+            <div class="hero-card-head">
+              <span class="hero-card-label">まず覚える大原則</span>
+              <span class="hero-card-sub">席次の基本構造</span>
+            </div>
+            <svg viewBox="0 0 380 230" class="hero-diagram-svg" role="img" aria-label="入口から遠い奥が上座、入口に近い手前が下座であることを示す俯瞰図">
+              <rect x="14" y="14" width="352" height="202" rx="12" fill="#F8F4EC" stroke="#1C3557" stroke-width="2" />
+              <!-- Upper zone shading -->
+              <rect x="24" y="24" width="332" height="72" rx="8" fill="rgba(168, 59, 51, 0.08)" stroke="rgba(168, 59, 51, 0.25)" stroke-dasharray="4 3" />
+              <text x="40" y="45" fill="#A83B33" font-size="11.5" font-weight="700">上座（かみざ）</text>
+              <text x="40" y="61" fill="#5A4A42" font-size="9.5">入口から最も遠い・落ち着く奥側</text>
+              <!-- Seat 1 -->
+              <circle cx="290" cy="60" r="22" fill="#A83B33" stroke="#E3C178" stroke-width="2.2" />
+              <text x="290" y="59" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">1</text>
+              <text x="290" y="72" text-anchor="middle" fill="#FCE8C8" font-size="8.5" font-weight="700">最上座</text>
+              <!-- Center table -->
+              <rect x="92" y="106" width="196" height="32" rx="6" fill="#DFC9A8" stroke="#8D6E48" stroke-width="1.4" />
+              <text x="190" y="126" text-anchor="middle" fill="#5B4429" font-size="10.5" font-weight="700">テーブル / 空間の中心</text>
+              <!-- Lower zone -->
+              <rect x="24" y="148" width="232" height="58" rx="8" fill="rgba(28, 53, 87, 0.06)" />
+              <text x="40" y="170" fill="#1C3557" font-size="11.5" font-weight="700">下座（しもざ）</text>
+              <text x="40" y="186" fill="#4A5568" font-size="9.5">出入口近く・案内や注文しやすい側</text>
+              <!-- Bottom seat -->
+              <circle cx="218" cy="177" r="19" fill="#5B6B7C" stroke="#FFFFFF" stroke-width="2" />
+              <text x="218" y="176" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">末</text>
+              <text x="218" y="188" text-anchor="middle" fill="#E4EBF2" font-size="8" font-weight="700">下座</text>
+              <!-- Door -->
+              <path d="M 304 216 L 304 176 A 40 40 0 0 1 344 216" fill="rgba(28, 53, 87, 0.08)" stroke="#1C3557" stroke-width="1.4" stroke-dasharray="3 2" />
+              <line x1="304" y1="216" x2="304" y2="176" stroke="#1C3557" stroke-width="2.6" />
+              <text x="325" y="207" text-anchor="middle" fill="#1C3557" font-size="9.5" font-weight="700">出入口</text>
+            </svg>
+            <div class="hero-card-stats">
+              <div><strong>8シーン</strong><span>上座・下座図解</span></div>
+              <div><strong>6ステップ</strong><span>名刺交換SVG</span></div>
+              <div><strong>37表現</strong><span>敬語・言い換え</span></div>
+              <div><strong>15問</strong><span>実践マナー検定</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Seating Etiquette (上座・下座) -->
+    <section class="section" id="seating">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">01 · SEATING ETIQUETTE SIMULATOR</p>
+            <h2 class="section-title">上座・下座 完全席次シミュレーター（全8シーン）</h2>
+            <p class="section-desc">
+              シーンを切り替えて図中の席番号をクリックすると、座るべき人・理由・現場でのひとことがわかります。「席次当て練習モード」で本番前のトレーニングも可能です。
+            </p>
+          </div>
+          <div class="section-head-action">
+            <button type="button" class="btn btn-outline btn-sm" id="seating-practice-toggle" aria-pressed="false">
+              席次当て練習モード
+            </button>
+          </div>
+        </div>
+
+        <!-- Scene selector tabs -->
+        <div class="scene-tabs" id="seating-tabs" role="tablist" aria-label="上座・下座の場面選択"></div>
+
+        <!-- Main Simulator Panel -->
+        <div class="seating-workspace">
+          <div class="seating-stage-card">
+            <div class="stage-header">
+              <div class="stage-title-group">
+                <h3 id="seating-scene-title">応接室</h3>
+                <span class="stage-badge" id="seating-scene-badge">来客対応の基本</span>
+              </div>
+              <div class="variant-pills" id="seating-variants" hidden></div>
+            </div>
+
+            <div class="practice-banner" id="seating-practice-banner" hidden></div>
+
+            <div class="svg-stage-wrap">
+              <svg
+                id="seating-svg"
+                viewBox="0 0 560 400"
+                class="seating-svg"
+                role="img"
+                aria-label="上座・下座の席次図解"
+              ></svg>
+            </div>
+
+            <div class="seat-legend" aria-label="凡例">
+              <span class="legend-item"><i class="legend-dot is-top"></i>1番：最上座（最上位者・主賓）</span>
+              <span class="legend-item"><i class="legend-dot is-mid"></i>中間順位（数字が小さいほど上位）</span>
+              <span class="legend-item"><i class="legend-dot is-bottom"></i>最下座（案内役・最年少）</span>
+            </div>
+          </div>
+
+          <aside class="seating-info-card" aria-label="選択した座席の詳細解説">
+            <div class="rule-summary-box">
+              <span class="rule-summary-label">この場面の決定ルール</span>
+              <p id="seating-rule-summary"></p>
+            </div>
+
+            <div id="seating-seat-detail"></div>
+
+            <div class="key-tip-box">
+              <span class="key-tip-label">例外・補足ポイント</span>
+              <p id="seating-key-tip"></p>
+            </div>
+          </aside>
+        </div>
+
+        <!-- 3 Golden Rules Strip -->
+        <div class="principles-grid" aria-label="上座・下座を見極める3つの黄金ルール">
+          <article class="principle-card">
+            <span class="principle-num">原則 01</span>
+            <h3>入口から最も遠い席が上座</h3>
+            <p>人の出入りや廊下の騒音から最も離れ、落ち着いて過ごせる奥の席が上位になります。下座はドアに近く、すぐ動ける側です。</p>
+          </article>
+          <article class="principle-card">
+            <span class="principle-num">原則 02</span>
+            <h3>景色・調度品が良い席が上座</h3>
+            <p>和室の「床の間の前」、レストランの「窓・景色が見えるソファ側」、新幹線の「窓際」など、見晴らしと格式の高さが優先されます。</p>
+          </article>
+          <article class="principle-card">
+            <span class="principle-num">原則 03</span>
+            <h3>安全で快適・案内役が動きやすい側が下座</h3>
+            <p>タクシーは安全な後部右が上座・精算する助手席が下座。ただし上司が運転する車では「話し相手・ナビ役」の助手席が最上座へ逆転します。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Business Card Exchange (名刺交換) -->
+    <section class="section section-alt" id="meishi">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">02 · BUSINESS CARD ETIQUETTE</p>
+            <h2 class="section-title">名刺の渡し方・受け取り方 完全マスター</h2>
+            <p class="section-desc">
+              名刺は相手の分身。準備から差し出し方、同時交換の手の動き、複数人でのテーブル上の並べ方、しまい方まで6ステップの図解で徹底解説します。
+            </p>
+          </div>
+        </div>
+
+        <!-- Step Navigation -->
+        <div class="step-nav" id="meishi-step-nav" role="tablist" aria-label="名刺交換ステップ選択"></div>
+
+        <!-- Step Viewer -->
+        <div class="meishi-stage">
+          <div class="meishi-visual-pane">
+            <div id="meishi-diagram"></div>
+            <div class="step-controls">
+              <button type="button" class="btn btn-outline btn-sm" id="meishi-prev">← 前のステップ</button>
+              <button type="button" class="btn btn-primary btn-sm" id="meishi-next">次のステップ →</button>
+            </div>
+          </div>
+          <div class="meishi-detail-pane" id="meishi-step-detail"></div>
+        </div>
+
+        <!-- Meishi NG Checklist & Q&A -->
+        <div class="meishi-subgrid">
+          <div class="meishi-subblock">
+            <h3 class="subblock-title">やりがちな名刺交換 NG動作 6選</h3>
+            <div class="ng-grid" id="meishi-ng-grid"></div>
+          </div>
+          <div class="meishi-subblock">
+            <h3 class="subblock-title">現場で迷う応用 Q&amp;A（複数人・忘れ・オンライン）</h3>
+            <div class="qa-list" id="meishi-qa-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sponsor Banner 1: HisatorNotebook Rich PR Card -->
+    <aside class="sponsor-section" aria-label="スポンサー案内：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card">
+          <div class="sponsor-brand-col">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="72"
+              height="72"
+              alt="HisatorNotebook 公式アイコン"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+          <div class="sponsor-body">
+            <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+            <h2 class="sponsor-title">商談メモ・名刺整理・ビジネス資料・資格勉強を、1つのワークスペースに。</h2>
+            <p class="sponsor-desc">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・PDF直接ペン書き込み・Word / Excel / PowerPoint編集・広告なし集中動画プレイヤー・3大AI連携（ChatGPT / Gemini / Claude）＆317資格試験対策を統合したオールインワン・ノートアプリ。日々の会議議事録や業務マニュアル、ビジネスマナー・資格学習の整理まで快適に完結します。
+            </p>
+            <ul class="sponsor-features">
+              <li>階層マインドマップ ＆ 全体図ミニマップ</li>
+              <li>PDF直接書き込み / Office / Markdown 編集</li>
+              <li>資料・画像・動画の2次元ギャラリー管理</li>
+              <li>広告なし集中動画プレイヤー</li>
+              <li>3大AI連携 ＆ 317資格試験対策パネル</li>
+            </ul>
+          </div>
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトを見る ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Section 3: Keigo & Wording Dictionary (敬語・言葉遣い) -->
+    <section class="section" id="keigo">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">03 · HONORIFICS &amp; BUSINESS WORDING</p>
+            <h2 class="section-title">敬語・NG言い換え・クッション言葉 早見辞典</h2>
+            <p class="section-desc">
+              「了解しましたはNG？」「行くの謙譲語は？」「角を立てずに断りたい」—— キーワード検索やカテゴリ絞り込みで、正しい敬語と品のある言い回しを即確認できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="keigo-toolbar">
+          <div class="filter-bar" id="keigo-filters" role="tablist" aria-label="敬語カテゴリ絞り込み"></div>
+          <div class="search-box">
+            <label class="sr-only" for="keigo-search">敬語・言葉遣いを検索</label>
+            <input
+              type="search"
+              id="keigo-search"
+              placeholder="キーワード検索（例：了解、行く、御社、断り、名前）"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+        <p class="keigo-count" id="keigo-count" aria-live="polite"></p>
+
+        <div class="keigo-grid" id="keigo-list"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Email, Chat, Phone & Online Meetings -->
+    <section class="section section-alt" id="communication">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">04 · EMAIL, CHAT, PHONE &amp; ONLINE</p>
+            <h2 class="section-title">メール・チャット・電話・オンライン会議マナー</h2>
+            <p class="section-desc">
+              基本のメール構造とそのままコピーできる4大テンプレート、現代のチャット・オンライン会議で評価が上がる実践ルールをまとめました。
+            </p>
+          </div>
+        </div>
+
+        <div class="scene-tabs" role="tablist" aria-label="コミュニケーション手段の切替">
+          <button type="button" class="scene-tab is-active" id="comm-tab-email" data-comm-tab="email" role="tab" aria-selected="true">
+            ビジネスメール・テンプレ
+          </button>
+          <button type="button" class="scene-tab" id="comm-tab-chat" data-comm-tab="chat" role="tab" aria-selected="false">
+            チャット（Slack / Teams）
+          </button>
+          <button type="button" class="scene-tab" id="comm-tab-phone" data-comm-tab="phone" role="tab" aria-selected="false">
+            電話応対マナー
+          </button>
+          <button type="button" class="scene-tab" id="comm-tab-online" data-comm-tab="online" role="tab" aria-selected="false">
+            オンライン会議
+          </button>
+        </div>
+
+        <!-- Panel 1: Email -->
+        <div class="comm-panel" data-comm-panel="email">
+          <div class="email-layout">
+            <div class="email-rules-col">
+              <h3>ビジネスメール 6つの基本構造</h3>
+              <ol class="email-anatomy">
+                <li><strong>件名</strong><span>一目で用件と送信元がわかる表現（例：【日程調整】〇〇の件）。</span></li>
+                <li><strong>宛名</strong><span>会社名 → 部署 → 役職 → 氏名＋様。「御中」と「様」や「部長様」の併用はNG。</span></li>
+                <li><strong>挨拶・名乗り</strong><span>社外は「いつも大変お世話になっております」、社内は「お疲れ様です」。</span></li>
+                <li><strong>要旨（結論）</strong><span>冒頭2〜3行で「何の連絡か」「いつまでに何をしてほしいか」を明示。</span></li>
+                <li><strong>詳細・箇条書き</strong><span>日時や項目は記号で整理し、スマホ画面でも読みやすく改行する。</span></li>
+                <li><strong>結び・署名</strong><span>「よろしくお願いいたします」の後に、会社名・氏名・連絡先の署名を添える。</span></li>
+              </ol>
+
+              <div class="to-cc-box">
+                <h4>To / CC / BCC の使い分け</h4>
+                <ul>
+                  <li><strong>To：</strong>返信や対応を求めるメインの相手（宛名に名前を記載）</li>
+                  <li><strong>CC：</strong>情報共有しておきたい上司・関係者（全員にアドレスが見える）</li>
+                  <li><strong>BCC：</strong>一斉送信などで他の受信者にアドレスを伏せたい相手（誤爆に要注意！）</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="email-tpl-col">
+              <div class="tpl-header">
+                <h3>そのまま使えるメールテンプレート</h3>
+                <div class="tpl-tabs" id="email-tpl-tabs"></div>
+              </div>
+              <div class="tpl-preview">
+                <div class="tpl-preview-meta">
+                  <span class="tpl-tag" id="email-tpl-tag">社外向け定番</span>
+                  <button type="button" class="btn btn-primary btn-sm" id="email-copy-btn">件名＋本文をコピー</button>
+                </div>
+                <div class="tpl-subject-row">
+                  <span class="tpl-subject-label">件名</span>
+                  <span class="tpl-subject-val" id="email-tpl-subject"></span>
+                </div>
+                <pre class="tpl-body" id="email-tpl-body"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Chat -->
+        <div class="comm-panel" data-comm-panel="chat" hidden>
+          <div class="guide-cards-grid">
+            <article class="guide-card">
+              <span class="guide-card-badge">基本作法</span>
+              <h4>「お疲れ様です」だけで送らず、1通で要点を完結</h4>
+              <ul class="check-list">
+                <li>「お疲れ様です！」だけ送って返信を待つと相手の集中を分断してしまう</li>
+                <li>挨拶＋結論＋質問（期限つき）を1メッセージにまとめて送るのがスマート</li>
+                <li>スレッド機能があるツールでは、話題ごとに必ずスレッド返信を使う</li>
+              </ul>
+            </article>
+            <article class="guide-card">
+              <span class="guide-card-badge">メンション・反応</span>
+              <h4>リアクションスタンプで「読んだよ」を即伝える</h4>
+              <ul class="check-list">
+                <li>@channel や @here などの全体通知は本当に全員必須の連絡だけに限定する</li>
+                <li>連絡を見たら「承知しました」の代わりにスタンプ（了解・確認済など）で即レスすると安心感が高い</li>
+                <li>回答に時間がかかる場合は「確認して本日15時までに返信します」と一次返信を入れる</li>
+              </ul>
+            </article>
+            <article class="guide-card">
+              <span class="guide-card-badge">時間配慮</span>
+              <h4>夜間・休日は予約送信を活用する</h4>
+              <ul class="check-list">
+                <li>業務時間外に急ぎでない連絡をする場合は、翌営業日朝の「予約送信」を使う</li>
+                <li>どうしても送る必要がある時は「お時間のある時（翌営業日）にご確認ください」と一言添える</li>
+                <li>誤送信や感情的な文章を防ぐため、送信前に一呼吸おいて読み返す</li>
+              </ul>
+            </article>
+            <article class="guide-card">
+              <span class="guide-card-badge">使い分け</span>
+              <h4>チャットとメール・電話の境界線</h4>
+              <ul class="check-list">
+                <li>チャット：社内連絡、スピード重視の確認、プロジェクトの進捗共有</li>
+                <li>メール：社外との正式な合意・見積送付・お詫び・エビデンスを残す連絡</li>
+                <li>電話：緊急トラブル・遅刻連絡・文面だとニュアンスが伝わりにくいお詫び</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 3: Phone -->
+        <div class="comm-panel" data-comm-panel="phone" hidden>
+          <div class="guide-cards-grid">
+            <article class="guide-card">
+              <span class="guide-card-badge">受電の基本</span>
+              <h4>3コール以内に出る・メモとペンを常備</h4>
+              <ul class="check-list">
+                <li>3コール以内に「お電話ありがとうございます。株式会社〇〇の［姓］でございます」と明るく応答</li>
+                <li>3コール以上待たせた場合は「大変お待たせいたしました」と一言お詫びを添える</li>
+                <li>社名・氏名・要件・折り返し電話番号は必ずメモし、最後に復唱確認する</li>
+              </ul>
+            </article>
+            <article class="guide-card">
+              <span class="guide-card-badge">取次ぎ・保留</span>
+              <h4>社内の人間には敬称なし・保留は30秒以内</h4>
+              <ul class="check-list">
+                <li>「〇〇部長ですね」ではなく「〇〇でございますね、少々お待ちください」と応答</li>
+                <li>担当者へ確認する間は必ず保留ボタンを押す（受話口を手で押さえるのはNG）</li>
+                <li>保留が30秒を超えそうな時は一度出て「お待たせして申し訳ございません」と折り返しを提案</li>
+              </ul>
+            </article>
+            <article class="guide-card">
+              <span class="guide-card-badge">不在対応</span>
+              <h4>戻り予定時刻と「折り返し／伝言」を確認</h4>
+              <ul class="check-list">
+                <li>「あいにく〇〇はただいま席を外しております（外出しております）」と丁寧に伝える</li>
+                <li>「15時頃に戻る予定ですが、戻り次第こちらからお電話差し上げましょうか」と提案</li>
+                <li>伝言メモには「日時・相手社名と氏名・電話番号・要件・自分の名前」を必ず記載</li>
+              </ul>
+            </article>
+            <article class="guide-card">
+              <span class="guide-card-badge">終話マナー</span>
+              <h4>相手が切ったのを確認してから静かに置く</h4>
+              <ul class="check-list">
+                <li>「失礼いたします」と挨拶し、相手が電話を切る（ツー音が鳴る）まで数秒待つ</li>
+                <li>受話器を置く時はフックを指でそっと押してから置くとガチャ音が響かない</li>
+                <li>自分からかけた場合も、目上の相手には相手が切るのを待つのがより丁寧</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 4: Online -->
+        <div class="comm-panel" data-comm-panel="online" hidden>
+          <div class="guide-cards-grid">
+            <article class="guide-card">
+              <span class="guide-card-badge">入室・環境</span>
+              <h4>3〜5分前入室・カメラ目線と明るい照明</h4>
+              <ul class="check-list">
+                <li>マイク・カメラ・背景のテストを済ませ、開始3〜5分前には待機室へ入室</li>
+                <li>カメラレンズが目の高さになるようPC下に台を置くと、見下ろす印象を避けられる</li>
+                <li>逆光を避け、表示名は「株式会社〇〇 氏名」とフルネーム＋社名に設定しておく</li>
+              </ul>
+            </article>
+            <article class="guide-card">
+              <span class="guide-card-badge">発言・聴き方</span>
+              <h4>聞き手はミュート・普段より大きめの頷き</h4>
+              <ul class="check-list">
+                <li>大人数の会議では発言しない時ミュートにし、タイピング音や生活音の混入を防ぐ</li>
+                <li>オンラインでは無表情が「怒っている・聞いていない」に見えやすいため、意識的に笑顔と頷きを</li>
+                <li>発言が重なったら「失礼しました、どうぞお先に」と譲り合うとスムーズ</li>
+              </ul>
+            </article>
+            <article class="guide-card">
+              <span class="guide-card-badge">画面共有</span>
+              <h4>通知オフ＆不要なタブを閉じてから共有</h4>
+              <ul class="check-list">
+                <li>チャット通知や別案件のメールが映り込まないよう、OSの通知オフ＆ウィンドウ単位で共有</li>
+                <li>共有を始めたら「今、資料の画面は見えていますでしょうか？」と必ず相手に確認</li>
+                <li>文字は少し大きめ（125〜150%）に拡大するとノートPCの相手も見やすい</li>
+              </ul>
+            </article>
+            <article class="guide-card">
+              <span class="guide-card-badge">退室マナー</span>
+              <h4>終了時はお客様・目上の人が退室してから</h4>
+              <ul class="check-list">
+                <li>お辞儀の代わりに軽く会釈しつつ「本日はありがとうございました」とカメラを見て挨拶</li>
+                <li>訪問側・主催側であれば、相手が退出ボタンをクリックするのを見届けてから退室する</li>
+                <li>会議直後に決定事項と次回アクションをチャット・メールで送ると信頼度が跳ね上がる</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Situational Business Manners (場面別マナー) -->
+    <section class="section" id="scenes">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">05 · SITUATIONAL ETIQUETTE GUIDE</p>
+            <h2 class="section-title">場面別・知っておきたい社会人マナー総合ガイド</h2>
+            <p class="section-desc">
+              挨拶とお辞儀の角度、訪問・来客対応、スーツの身だしなみ、会食・乾杯、冠婚葬祭（水引・袱紗）、報連相まで実務の要点を厳選しました。
+            </p>
+          </div>
+        </div>
+
+        <div class="scene-tabs" id="scenes-tabs" role="tablist" aria-label="場面別マナーカテゴリ"></div>
+        <div class="scenes-panel" id="scenes-content"></div>
+      </div>
+    </section>
+
+    <!-- Section 6: Practice Quiz (実践検定クイズ) -->
+    <section class="section section-alt" id="quiz">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">06 · INTERACTIVE CERTIFICATION QUIZ</p>
+            <h2 class="section-title">社会人マナー実践検定（全15問）</h2>
+            <p class="section-desc">
+              上座・下座、名刺交換、敬語・メール、訪問・慶弔の知識を4択クイズでチェック。カテゴリ別演習や「間違えた問題だけ復習」にも対応しています。
+            </p>
+          </div>
+        </div>
+
+        <div class="quiz-shell" id="quiz-container"></div>
+      </div>
+    </section>
+
+    <!-- Sponsor Banner 2: Compact PR Strip before Footer -->
+    <aside class="sponsor-section sponsor-section-compact" aria-label="スポンサー案内：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-compact">
+          <div class="sponsor-compact-left">
+            <img
+              class="sponsor-compact-logo"
+              src="./assets/hisator-logo.png"
+              width="50"
+              height="50"
+              alt="HisatorNotebook"
+              decoding="async"
+            />
+            <div class="sponsor-compact-text">
+              <div class="sponsor-compact-meta">
+                <span class="sponsor-pr-badge">PR · 広告</span>
+                <span>Windows / Android 対応 · 30言語対応</span>
+              </div>
+              <h3>会議メモ・資料・資格学習・動画を1つに整理 — HisatorNotebook</h3>
+              <p>マインドマップ・PDF直接書き込み・Office編集・広告なし動画プレイヤー・3大AI＆317資格対策を統合したオールインワン・ワークスペース。</p>
+            </div>
+          </div>
+          <a
+            class="btn btn-primary btn-sm"
+            id="ad-bottom-cta"
+            href="https://hisator-notebook.com/"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+          >
+            hisator-notebook.com を見る ↗
+          </a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Site Footer with Live Visitor Counter Card -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="#top">
+            <img class="brand-mark" src="./favicon.svg" width="34" height="34" alt="" />
+            <span class="brand-text">
+              <span class="brand-title">社会人マナー辞典</span>
+              <span class="brand-sub">Business Manners Atlas</span>
+            </span>
+          </a>
+          <p>
+            日本のビジネスマナーの基本は「相手への思いやりを、誰もが迷わない形にしたもの」です。上座・下座の席次、名刺交換、敬語、メール、訪問・慶弔作法まで、新社会人から中堅まで必要なときにすぐ参照できるようまとめました。
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-links-title">コンテンツ目次</h3>
+          <ul class="footer-links">
+            <li><a href="#seating">上座・下座 席次シミュレーター（全8シーン）</a></li>
+            <li><a href="#meishi">名刺交換 6ステップ図解＆並べ方</a></li>
+            <li><a href="#keigo">敬語・NG言い換え・クッション言葉辞典</a></li>
+            <li><a href="#communication">メールテンプレート・電話・オンライン会議</a></li>
+            <li><a href="#scenes">お辞儀・訪問・服装・会食・慶弔マナー</a></li>
+            <li><a href="#quiz">社会人マナー実践検定（全15問）</a></li>
+            <li><a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook (PR) ↗</a></li>
+            <li><a href="https://pg-darksan.github.io/" target="_blank" rel="noopener noreferrer">制作サイト一覧 ↗</a></li>
+          </ul>
+        </div>
+
+        <!-- Live Visitor Counter Card -->
+        <div class="visitor-card" id="visitor-counter-card" aria-label="サイト来客数カウンター">
+          <div class="visitor-card-head">
+            <span class="visitor-card-title">来客数カウンター</span>
+            <span class="vc-live-badge">
+              <span class="vc-dot" id="vc-status-dot"></span>
+              <span id="vc-status-note">集計中...</span>
+            </span>
+          </div>
+          <div class="visitor-stats">
+            <div class="visitor-stat-box">
+              <div class="visitor-stat-label">累計来客数</div>
+              <div class="visitor-stat-num" id="footer-visitor-count">---</div>
+            </div>
+            <div class="visitor-stat-box">
+              <div class="visitor-stat-label">本日 <span id="vc-today-date"></span></div>
+              <div class="visitor-stat-num" id="footer-today-count">---</div>
+            </div>
+            <div class="visitor-stat-box">
+              <div class="visitor-stat-label">あなたの訪問</div>
+              <div class="visitor-stat-num" id="personal-visit-count">1</div>
+            </div>
+          </div>
+          <p class="visitor-note">
+            同一セッション内のリロード重複加算を防ぎつつ、全訪問者の累計と本日（JST）の来客数をリアルタイム集計しています。
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 社会人マナー辞典 (Business Manners Atlas) · Pure HTML / CSS / JS</span>
+        <span>Hosted on GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="bm-toast" id="bm-toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./seating.js"></script>
+  <script src="./counter.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
