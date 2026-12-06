@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://business-manners.hisator-notebook.com/sitemap.xml
