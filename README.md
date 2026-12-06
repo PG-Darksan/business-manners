@@ -2,7 +2,7 @@
 
 どちらが上座で下座か、名刺の正しい渡し方・並べ方、敬語とNG言い換え、ビジネスメール・電話・オンライン会議、お辞儀・訪問・慶弔マナーまでを図解とインタラクティブ演習でまとめた静的Webサイトです。
 
-- **公開URL (GitHub Pages)**: https://pg-darksan.github.io/business-manners/
+- **公開URL (GitHub Pages)**: https://business-manners.hisator-notebook.com/
 
 ## 主な機能
 
