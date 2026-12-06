@@ -465,7 +465,7 @@
       }
 
       if (!filtered.length) {
-        listEl.innerHTML = `<div class="empty-state">「${escapeHtml(query)}」に一致する表現が見つかりませんでした。別のキーワード（例：了解、行く、御社、依頼）でお試しください。</div>`;
+        listEl.innerHTML = `<div class="empty-state">「${escapeHtml(query)}」に一致する表現なし。別のキーワード（例：了解、行く、御社、依頼）を試す</div>`;
         return;
       }
 
@@ -814,10 +814,10 @@
     }
 
     function getRank(ratio) {
-      if (ratio >= 0.9) return { grade: "Sランク · マナー師範代", msg: "どのビジネスシーンでも堂々と振る舞える完璧な所作知識です！" };
-      if (ratio >= 0.75) return { grade: "Aランク · スマートビジネスパーソン", msg: "実務で困らない高いマナー力です。細かな例外ルールも押さえています。" };
-      if (ratio >= 0.5) return { grade: "Bランク · 実用レベル", msg: "基本は身についています。間違えた設問だけ復習すれば現場でも安心です。" };
-      return { grade: "Cランク · 基礎から総復習", msg: "上座・下座シミュレーターや名刺ステップ図解でポイントをおさらいしましょう！" };
+      if (ratio >= 0.9) return { grade: "Sランク · マナー師範代", msg: "どの場面でも堂々と振る舞える完璧な所作知識" };
+      if (ratio >= 0.75) return { grade: "Aランク · スマートビジネスパーソン", msg: "実務で困らない高いマナー力。細かな例外ルールも押さえている" };
+      if (ratio >= 0.5) return { grade: "Bランク · 実用レベル", msg: "基本は身についている。間違えた設問を復習すれば現場でも安心" };
+      return { grade: "Cランク · 基礎から総復習", msg: "上座・下座シミュレーターや名刺ステップ図解で要点を復習" };
     }
 
     function render() {
@@ -898,7 +898,7 @@
             answered
               ? `
                 <div class="quiz-feedback ${selectedOpt === q.answer ? "is-correct" : "is-wrong"}">
-                  <strong>${selectedOpt === q.answer ? "○ 正解です！" : "× 不正解"}</strong>
+                  <strong>${selectedOpt === q.answer ? "○ 正解" : "× 不正解"}</strong>
                   <p>${escapeHtml(q.explanation)}</p>
                   <button type="button" class="btn btn-primary btn-sm" id="quiz-next-btn">
                     ${idx + 1 < questionPool.length ? "次の問題へ →" : "結果を見る →"}

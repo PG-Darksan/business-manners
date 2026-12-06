@@ -746,7 +746,7 @@
         practiceBannerEl.innerHTML = `
           <div>
             <strong>全${total}席クリア！</strong>
-            <span>${state.mistakes === 0 ? "ノーミスで完璧な席次判断です。" : `ミス ${state.mistakes}回 で全席正解しました。`}</span>
+            <span>${state.mistakes === 0 ? "ノーミスで完璧な席次判断" : `ミス ${state.mistakes}回 で全席正解`}</span>
           </div>
           <button type="button" class="btn btn-sm btn-outline" id="seating-practice-retry">もう一度挑戦</button>
         `;
@@ -768,7 +768,7 @@
         practiceBannerEl.innerHTML = `
           <div>
             <strong>練習中：次は「${targetLabel}」の席をクリック！</strong>
-            <span>${state.feedbackText || "図の中の「？」から正しい席を選んでください。"}</span>
+            <span>${state.feedbackText || "図の中の「？」から正しい席を選択"}</span>
           </div>
           <span class="practice-progress">${state.revealedRanks.length} / ${total}</span>
         `;
@@ -803,8 +803,8 @@
         } else {
           detailEl.innerHTML = `
             <div class="seat-detail-empty">
-              <p class="seat-detail-empty-title">上座から順に席を当ててみましょう</p>
-              <p>まずは <strong>1番（最上座）</strong> だと思う「？」マークをクリックしてください。迷ったら「入口から遠い・安全・見晴らしが良い」の3原則を思い出しましょう。</p>
+              <p class="seat-detail-empty-title">上座から順に席を当てる</p>
+              <p>まずは <strong>1番（最上座）</strong> だと思う「？」をクリック。迷ったら「入口から遠い・安全・見晴らしが良い」の3原則を思い出す</p>
             </div>
           `;
         }
@@ -875,12 +875,12 @@
             state.nextTargetRank += 1;
             state.wrongRank = null;
             state.selectedRank = clicked.rank;
-            state.feedbackText = `正解！${clicked.rank}番（${clicked.label}）です。`;
+            state.feedbackText = `正解！${clicked.rank}番（${clicked.label}）`;
             renderAll();
           } else {
             state.mistakes += 1;
             state.wrongRank = clicked.rank;
-            state.feedbackText = `惜しい！その席は${state.nextTargetRank}番ではありません。入口や運転席との位置関係をもう一度確認してみましょう。`;
+            state.feedbackText = `惜しい！その席は${state.nextTargetRank}番ではない。入口や運転席との位置関係を再確認`;
             renderSvg();
             renderPracticeBanner();
             window.setTimeout(() => {
